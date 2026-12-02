@@ -1,0 +1,2 @@
+# Projeto Movimento
+Aplicativo estático e independente para treino iniciante em casa, caminhada progressiva e histórico pessoal. Abra index.html ou importe o repositório na Vercel (Framework: Other, sem build). Dados pessoais são preenchidos e salvos no navegador via localStorage; não são incluídos no repositório. Fotografias e ilustrações externas são referências e exigem internet; fontes identificadas no site. Plano não substitui avaliação profissional.
